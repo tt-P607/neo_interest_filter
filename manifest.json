@@ -3,6 +3,16 @@
   "version": "1.0.0",
   "description": "Neo-Interest-Filter：为 Neo-Default-Chatter 提供语义兴趣值消息过滤",
   "author": "言柒",
+  "categories": [
+    "chat"
+  ],
+  "tags": [
+    "interest",
+    "filter",
+    "semantic",
+    "chatter",
+    "ai"
+  ],
   "dependencies": {
     "plugins": [
       "neo_default_chatter"
