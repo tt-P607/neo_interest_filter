@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+
+# 运行时数据（模型 / 数据集）
+data/
+*.pkl
+*.joblib
+
+# 日志
+logs/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# 测试缓存
+.pytest_cache/
+.coverage
+htmlcov/

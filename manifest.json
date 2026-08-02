@@ -1,0 +1,42 @@
+{
+  "name": "neo_interest_filter",
+  "version": "1.0.0",
+  "description": "Neo-Interest-Filter：为 Neo-Default-Chatter 提供语义兴趣值消息过滤",
+  "author": "言柒",
+  "dependencies": {
+    "plugins": [
+      "neo_default_chatter"
+    ],
+    "components": []
+  },
+  "include": [
+    {
+      "component_type": "event_handler",
+      "component_name": "interest_filter",
+      "dependencies": [],
+      "enabled": true
+    },
+    {
+      "component_type": "event_handler",
+      "component_name": "reply_boost",
+      "dependencies": [],
+      "enabled": true
+    }
+  ],
+  "entry_point": "plugin.py",
+  "api_version": {
+    "event_api": "1.0.0",
+    "log_api": "1.0.0",
+    "config_api": "1.0.0",
+    "llm_api": "1.0.0",
+    "database_api": "1.0.0",
+    "send_api": "1.0.0"
+  },
+  "min_core_version": "1.2.0-rc.2",
+  "python_dependencies": [
+    "scikit-learn>=1.5.0",
+    "numpy>=2.0.0",
+    "joblib>=1.4.0"
+  ],
+  "dependencies_required": true
+}
