@@ -1,6 +1,6 @@
 {
   "name": "neo_interest_filter",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Neo-Interest-Filter：为 Neo-Default-Chatter 提供语义兴趣值消息过滤",
   "author": "言柒",
   "categories": [

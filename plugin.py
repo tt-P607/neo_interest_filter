@@ -24,8 +24,6 @@ class NeoInterestFilterPlugin(BasePlugin):
     """Neo-Interest-Filter 插件。"""
 
     plugin_name = "neo_interest_filter"
-    plugin_author = "言柒"
-    plugin_description = "为 Neo-Default-Chatter 提供语义兴趣值消息过滤"
     configs = [NeoInterestFilterConfig]
 
     async def on_plugin_loaded(self) -> None:
